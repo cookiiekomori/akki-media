@@ -27,3 +27,8 @@
  
 Вопросы об Акки и помощь с настройкой: [︿ ATRIUM](https://discord.gg/ZSUpv25GRz).
 
+
+## Документы / Legal
+
+- [Политика конфиденциальности / Privacy Policy](PRIVACY.md)
+- [Условия использования / Terms of Service](TERMS.md)
