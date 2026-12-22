@@ -2,6 +2,8 @@
 
 ![Akki](Akki-Discovery-Cover.png)
 
+[![AKKI SERVERS](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcookiiekomori%2Fakki-media%2Fmain%2Fservers.json&query=%24.servers&label=AKKI%20SERVERS&color=7C2437&labelColor=25232A&style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=1193474815655411782) [![ATRIUM MEMBERS](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FZSUpv25GRz%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&label=ATRIUM%20MEMBERS&color=7C2437&labelColor=25232A&style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZSUpv25GRz)
+
 [Русский](#russian) · [English](#english)
 
 <a name="russian"></a>
