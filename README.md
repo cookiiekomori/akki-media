@@ -1,34 +1,73 @@
 # Akki
 
-**Акки — хранитель зала и бот для Discord-сообществ.** Он помогает команде следить за порядком, а участникам — общаться, обустраивать свои комнаты, собираться в кланы и проводить события.
+![Akki](Akki-Discovery-Cover.png)
 
-## Для участников
+[Русский](#russian) · [English](#english)
 
-- **Профиль и достижения.** Оформи свою карточку, добавь пару слов о себе и выставь до трёх любимых значков. За участие в жизни сервера можно получать достижения и награды.
-- **Статистика, уровни и топы.** Посмотри, сколько сообщений ты отправил и сколько времени провёл в голосовых каналах, с камерой или трансляцией. Опыт начисляется за общение, а отдельный рейтинг показывает самых активных за последние 7 или 30 дней.
-- **Награды, магазин и подарки.** Забирай ежедневные награды, переводи монеты другим участникам и обменивай их на временные или личные роли, комнаты и реакции. Купленные вещи можно активировать из инвентаря, а подарки — отправлять другим участникам.
-- **Свои комнаты и пары.** Настраивай личный голосовой канал и решай, кто может в него заходить. Участники могут оформить брак и открыть общую комнату Love Room.
-- **Кланы, события и сезоны.** Объединяйтесь в кланы с общими каналами и кассой. Кланы могут предлагать события для серверной афиши. Участие приносит награды, а сезонные события влияют на рейтинг кланов.
+<a name="russian"></a>
 
-## Для команды сервера
+## Акки
 
-- **Модерация Warden.** Предупреждения, муты в чате и войсе, автоматический мут за накопленные предупреждения и Jail — временная изоляция от основных каналов. Участник может обжаловать Jail.
-- **Жалобы.** Участник может описать нарушение и приложить скриншот. Модератор берёт жалобу в работу и фиксирует решение.
-- **Журнал Sentinel.** Команда видит, что происходит на сервере: удаление и правки сообщений, вход и выход участников, изменения ролей и каналов, наказания и другие действия модераторов.
-- **Настройки и права.** Владелец решает, какие модули включить, куда отправлять уведомления и кому давать доступ к командам. Права можно назначать через роли или лично.
+**Акки — хранитель зала и универсальный бот для Discord-сообществ.** Он помогает команде поддерживать порядок, а участникам — общаться, развиваться, обустраивать свои комнаты, объединяться в кланы и проводить события.
 
-## С чего начать
+### Для участников
 
-Вызови `/help` на сервере: Акки покажет команды, доступные именно тебе. Чтобы узнать подробнее о конкретной команде, выбери её в `/help`.
+- **Профили и достижения.** Оформляй свою карточку, добавляй описание и выбирай значки достижений. За участие в жизни сервера можно получать награды.
+- **Статистика, уровни и рейтинги.** Следи за количеством сообщений, временем в голосовых каналах, с камерой и трансляцией. Получай опыт за общение и сравнивай активность за 7 или 30 дней.
+- **Экономика, магазин и подарки.** Забирай ежедневные награды, переводи монеты, покупай временные и личные роли, комнаты и реакции. Управляй покупками в инвентаре и дари предметы другим участникам.
+- **Личные комнаты и пары.** Настраивай собственные голосовые комнаты и доступ к ним. Оформляй брак и открывай совместную Love Room.
+- **Кланы, события и сезоны.** Объединяйся с другими участниками, развивай клан с общими каналами и кассой, предлагай события и участвуй в сезонных рейтингах.
 
-Набор команд зависит от включённых модулей и твоих прав. Часть описанных возможностей ещё в разработке.
- 
-## Поддержка
- 
-Вопросы об Акки и помощь с настройкой: [︿ ATRIUM](https://discord.gg/ZSUpv25GRz).
+### Для команды сервера
 
+- **Warden — модерация.** Предупреждения, муты в чате и войсе, автоматические ограничения и Jail — изоляция от основных каналов с возможностью обжалования.
+- **Жалобы.** Участники могут описать нарушение и прикрепить доказательства. Команда берёт жалобы в работу и фиксирует решения.
+- **Sentinel — журналы.** Удаление и изменение сообщений, вход и выход участников, изменения ролей, никнеймов и каналов, наказания, действия модераторов и служебные события.
+- **Управление и права доступа.** Владелец сервера настраивает модули, уведомления, команду и доступ к функциям по ролям или отдельным участникам.
 
-## Документы / Legal
+### С чего начать
 
-- [Политика конфиденциальности / Privacy Policy](PRIVACY.md)
-- [Условия использования / Terms of Service](TERMS.md)
+Вызови `/help` на сервере: Акки покажет доступные именно тебе команды. Набор функций зависит от настроек сервера, включённых модулей и твоих прав доступа.
+
+### Поддержка и документы
+
+- [︿ ATRIUM — сервер поддержки](https://discord.gg/ZSUpv25GRz)
+- [Политика конфиденциальности](PRIVACY.md#russian)
+- [Условия использования](TERMS.md#russian)
+
+[English version](#english)
+
+---
+
+<a name="english"></a>
+
+## Akki
+
+**Akki is the guardian of the hall and an all-in-one bot for Discord communities.** It helps server staff maintain order while giving members ways to connect, progress, personalize their rooms, form clans and organize events.
+
+### For members
+
+- **Profiles and achievements.** Customize your profile card, add a bio and choose achievement badges. Earn rewards by taking part in community life.
+- **Statistics, levels and rankings.** Track messages, voice time, camera and streaming activity. Earn XP through interaction and compare activity over 7 or 30 days.
+- **Economy, shop and gifts.** Claim daily rewards, transfer coins, buy temporary and personal roles, rooms and reactions. Manage purchases in your inventory and give items to other members.
+- **Private rooms and couples.** Customize personal voice rooms and decide who can join. Get married and unlock a shared Love Room.
+- **Clans, events and seasons.** Join forces with other members, grow a clan with shared channels and a treasury, propose events and compete in seasonal rankings.
+
+### For server staff
+
+- **Warden — moderation.** Warnings, text and voice mutes, automatic restrictions, and Jail — isolation from the main channels with an appeal process.
+- **Reports.** Members can describe violations and attach evidence. Staff can claim reports, review them and record decisions.
+- **Sentinel — logging.** Message deletions and edits, member joins and departures, role, nickname and channel changes, punishments, moderator actions and operational events.
+- **Administration and access control.** Server owners configure modules, notifications, staff and access to features for individual members or roles.
+
+### Getting started
+
+Run `/help` on a server to see the commands available to you. Available features depend on server settings, enabled modules and your access permissions.
+
+### Support and legal documents
+
+- [︿ ATRIUM — support server](https://discord.gg/ZSUpv25GRz)
+- [Privacy Policy](PRIVACY.md#english)
+- [Terms of Service](TERMS.md#english)
+
+[Русская версия](#russian)
