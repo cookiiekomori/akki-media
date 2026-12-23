@@ -23,7 +23,7 @@
 ### Для команды сервера
 
 - **Warden — модерация.** Предупреждения, муты в чате и войсе, автоматические ограничения и Jail — изоляция от основных каналов с возможностью обжалования.
-- **Жалобы.** Участники могут описать нарушение и прикрепить доказательства. Команда берёт жалобы в работу и фиксирует решения.
+- **Система тикетов.** Участники могут создавать обращения и общаться с командой в закрытом чате, прикладывая необходимые материалы.
 - **Sentinel — журналы.** Удаление и изменение сообщений, вход и выход участников, изменения ролей, никнеймов и каналов, наказания, действия модераторов и служебные события.
 - **Управление и права доступа.** Владелец сервера настраивает модули, уведомления, команду и доступ к функциям по ролям или отдельным участникам.
 
@@ -58,7 +58,7 @@
 ### For server staff
 
 - **Warden — moderation.** Warnings, text and voice mutes, automatic restrictions, and Jail — isolation from the main channels with an appeal process.
-- **Reports.** Members can describe violations and attach evidence. Staff can claim reports, review them and record decisions.
+- **Ticket system.** Members can submit requests, communicate with staff in a private channel and attach relevant materials.
 - **Sentinel — logging.** Message deletions and edits, member joins and departures, role, nickname and channel changes, punishments, moderator actions and operational events.
 - **Administration and access control.** Server owners configure modules, notifications, staff and access to features for individual members or roles.
 

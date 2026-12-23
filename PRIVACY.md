@@ -20,10 +20,11 @@ Discord отдельно обрабатывает данные в соответ
 - Настройки сервера, права доступа, состав команды, назначения и изменения ролей, действия администраторов.
 - Статистика активности: количество сообщений и взаимодействий, время подключения к голосовым каналам, продолжительность использования камеры и трансляций, отметки времени. Акки не записывает звук, разговоры, видео или содержимое экрана.
 - Данные прогресса: опыт, уровни, награды, балансы виртуальных монет, история переводов и административных изменений, а при подключении соответствующих функций — профили, достижения, инвентари, личные комнаты, пары, кланы и участие в событиях.
-- Данные модерации: предупреждения, ограничения, изоляция (Jail), сроки, основания, история действий, апелляции и жалобы. Описание нарушения и добровольно приложенное доказательство, включая изображение, могут сохраняться при рассмотрении жалобы.
+- Данные модерации: предупреждения, ограничения, изоляция (Jail), сроки, основания, история действий и апелляции.
+- Данные обращений (тикетов): сведения, указанные в форме, сообщения в закрытом чате и добровольно приложенные материалы, включая изображения, могут обрабатываться при рассмотрении обращения.
 - Служебные данные: вызовы команд, время событий, состояния модулей, ошибки и сведения, необходимые для диагностики и безопасности.
 
-Sentinel фиксирует события изменения и удаления сообщений в каналах, для которых включено журналирование. При удалении в журнале отображается исходный текст сообщения, при изменении — текст до и после правки. Запись также может содержать идентификатор сообщения, автора, канал, время события и ссылку на сообщение. Для восстановления исходного текста Акки временно сохраняет содержимое сообщений. Доступ к журналам предоставляется только уполномоченным лицам для целей модерации. Sentinel не предназначен для создания бессрочного архива переписки и не собирает личные сообщения между пользователями. Исходные данные хранятся не дольше, чем это необходимо для работы журналирования; записи о нарушениях хранятся в соответствии с их целями модерации и правилами удаления данных. Материалы, которые пользователь сам передал в жалобе или обращении, обрабатываются отдельно.
+Sentinel фиксирует события изменения и удаления сообщений в каналах, для которых включено журналирование. При удалении в журнале отображается исходный текст сообщения, при изменении — текст до и после правки. Запись также может содержать идентификатор сообщения, автора, канал, время события и ссылку на сообщение. Для восстановления исходного текста Акки временно сохраняет содержимое сообщений. Доступ к журналам предоставляется только уполномоченным лицам для целей модерации. Sentinel не предназначен для создания бессрочного архива переписки и не собирает личные сообщения между пользователями. Исходные данные хранятся не дольше, чем это необходимо для работы журналирования; записи о нарушениях хранятся в соответствии с их целями модерации и правилами удаления данных. Материалы, которые пользователь сам передал в тикете, обрабатываются отдельно.
 
 Акки не запрашивает пароли, токены аккаунтов Discord, банковские реквизиты или документы, удостоверяющие личность, для обычного использования.
 
@@ -38,7 +39,7 @@ Sentinel фиксирует события изменения и удалени�
 ## 4. Кто может видеть данные
 
 - Участники сервера могут видеть сведения, которые соответствующая функция делает доступными: например, рейтинг, уровень, статистику или публичную карточку участника.
-- Владелец сервера и лица с назначенными правами могут видеть относящиеся к их обязанностям настройки, журналы, жалобы и записи о модерации.
+- Владелец сервера и лица с назначенными правами могут видеть относящиеся к их обязанностям настройки, журналы, обращения и записи о модерации.
 - Для модерации и доставки журналов может использоваться настроенный владельцем служебный канал, в том числе на другом подконтрольном ему сервере. Такой канал должен быть закрыт для посторонних; передача данных допускается только в пределах разрешений Discord и применимого законодательства.
 - Разработчик Akki и уполномоченные поставщики инфраструктуры получают доступ лишь в объёме, необходимом для работы, поддержки и безопасности приложения. Discord получает сведения, необходимые для исполнения команд и доставки сообщений. Данные также могут предоставляться по законному требованию компетентного органа.
 
@@ -48,9 +49,9 @@ Sentinel фиксирует события изменения и удалени�
 
 Данные сохраняются только на срок, необходимый для соответствующей цели обработки, обеспечения безопасности и исполнения законных обязанностей.
 
-После выхода участника с сервера базовые записи его статистики, опыта и баланса подлежат очистке по истечении 30 суток. Это не означает автоматического уничтожения всех записей: материалы о жалобах, наказаниях, операциях и служебном аудите имеют отдельные цели хранения. Агрегированные или обезличенные данные могут сохраняться без привязки к пользователю.
+После выхода участника с сервера базовые записи его статистики, опыта и баланса подлежат очистке по истечении 30 суток. Это не означает автоматического уничтожения всех записей: материалы обращений, записи о наказаниях, операциях и служебном аудите имеют отдельные цели хранения. Агрегированные или обезличенные данные могут сохраняться без привязки к пользователю.
 
-Карточки завершённых жалоб и другие записи, размещённые Акки в Discord, могут оставаться в каналах сервера. Прекращение использования приложения или отключение модуля не удаляет такие сообщения автоматически. При удалении данных из рабочих систем остаточные копии могут существовать до окончания установленного цикла резервирования; они не должны использоваться для восстановления удалённых данных без законного основания.
+Материалы завершённых тикетов и другие записи, размещённые Акки в Discord, могут оставаться в каналах сервера. Прекращение использования приложения или отключение модуля не удаляет такие сообщения автоматически. При удалении данных из рабочих систем остаточные копии могут существовать до окончания установленного цикла резервирования; они не должны использоваться для восстановления удалённых данных без законного основания.
 
 Запрос на удаление рассматривается независимо от автоматического срока очистки. Удаление выполняется без неоправданной задержки, кроме случаев обязательного хранения по закону. Если приложение прекращает работу или данные больше не нужны для разрешённых функций Discord, они подлежат удалению.
 
@@ -102,10 +103,11 @@ Discord processes data separately under its own [Privacy Policy](https://discord
 - Server settings, access permissions, staff membership, role assignments and changes, and administrative actions.
 - Activity statistics: message and interaction counts, voice channel connection time, duration of camera and streaming activity, and timestamps. Akki does not record audio, conversations, video or screen content.
 - Progress data: experience, levels, rewards, virtual coin balances, transfer history and administrative changes; where the respective features are enabled, profiles, achievements, inventories, private rooms, partnerships, clans and event participation.
-- Moderation data: warnings, restrictions, isolation (Jail), durations, reasons, action history, appeals and reports. Descriptions of violations and evidence voluntarily submitted, including images, may be retained while a report is being reviewed.
+- Moderation data: warnings, restrictions, isolation (Jail), durations, reasons, action history and appeals.
+- Ticket data: information submitted through the form, messages in the private channel and voluntarily attached materials, including images, may be processed when handling a ticket.
 - Operational data: command use, event times, module states, errors and information necessary for troubleshooting and security.
 
-Sentinel records message edits and deletions in channels configured for logging. A deletion log displays the original text, while an edit log displays the text before and after the edit. The record may also include the message identifier, author, channel, event time and message link. Akki temporarily retains message content to recover the original text. Logs are accessible only to authorized people for moderation purposes. Sentinel is not intended to create an indefinite conversation archive and does not collect private messages between users. Original data is retained no longer than necessary for logging; records relating to violations are retained according to their moderation purposes and data deletion rules. Materials a user voluntarily submits in a report or support request are processed separately.
+Sentinel records message edits and deletions in channels configured for logging. A deletion log displays the original text, while an edit log displays the text before and after the edit. The record may also include the message identifier, author, channel, event time and message link. Akki temporarily retains message content to recover the original text. Logs are accessible only to authorized people for moderation purposes. Sentinel is not intended to create an indefinite conversation archive and does not collect private messages between users. Original data is retained no longer than necessary for logging; records relating to violations are retained according to their moderation purposes and data deletion rules. Materials a user voluntarily submits in a ticket are processed separately.
 
 Akki does not request Discord account passwords or tokens, bank details, or identity documents for ordinary use.
 
@@ -120,7 +122,7 @@ Data is not sold or used for targeted advertising, credit scoring, surveillance 
 ## 4. Who can see data
 
 - Server members may see information a feature makes available, such as a ranking, level, statistics or a public member card.
-- The server owner and people granted appropriate permissions may see settings, logs, reports and moderation records relevant to their duties.
+- The server owner and people granted appropriate permissions may see settings, logs, tickets and moderation records relevant to their duties.
 - Moderation and log delivery may use a staff channel configured by the server owner, including a channel on another server under their control. Such channels must be restricted to authorized people; data sharing is permitted only within Discord's rules and applicable law.
 - Akki's developer and authorized infrastructure providers have access only as needed for operation, support and security. Discord receives information required to execute commands and deliver messages. Data may also be disclosed in response to a lawful request by a competent authority.
 
@@ -130,9 +132,9 @@ Akki's infrastructure is hosted by Timeweb Cloud in the Netherlands. Access and 
 
 Data is retained only as long as needed for its processing purpose, security and compliance with legal obligations.
 
-After a member leaves a server, basic records of their statistics, experience and balance are scheduled for deletion after 30 days. This does not mean all records are automatically erased: reports, punishments, transactions and administrative audit records have separate retention purposes. Aggregated or anonymized information may be retained without identifying a user.
+After a member leaves a server, basic records of their statistics, experience and balance are scheduled for deletion after 30 days. This does not mean all records are automatically erased: tickets, punishments, transactions and administrative audit records have separate retention purposes. Aggregated or anonymized information may be retained without identifying a user.
 
-Completed report cards and other records that Akki posts on Discord may remain in server channels. Disabling a module or ceasing use of the application does not automatically delete those messages. After deletion from live systems, residual copies may remain until the established backup rotation ends; such copies must not be used to restore deleted data without a lawful basis.
+Materials from closed tickets and other records that Akki posts on Discord may remain in server channels. Disabling a module or ceasing use of the application does not automatically delete those messages. After deletion from live systems, residual copies may remain until the established backup rotation ends; such copies must not be used to restore deleted data without a lawful basis.
 
 Deletion requests are considered independently of automatic expiry. Data is deleted without undue delay unless retention is required by law. Data must also be deleted if the application ceases operation or the data is no longer needed for permitted Discord functionality.
 

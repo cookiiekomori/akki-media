@@ -16,7 +16,7 @@
 
 ## 2. Функции и доступ
 
-Акки предоставляет инструменты управления сообществом, модерации, журналов, статистики и уровней, виртуальной экономики, профилей, достижений, магазина, личных комнат, пар, кланов и событий.
+Акки предоставляет инструменты управления сообществом: модерацию, систему тикетов, журналы, статистику и уровни, виртуальную экономику, профили, достижения, магазин, личные комнаты, пары, кланы и события.
 
 Доступность зависит от включённых модулей, настроек сервера, разрешений Discord и назначенных прав. Владелец сервера решает, какие модули использовать.
 
@@ -26,9 +26,9 @@
 
 Устанавливать Акки и управлять настройками должен пользователь, имеющий на это полномочия.
 
-Администрация сервера обязуется предоставлять только необходимые разрешения, проверять права сотрудников, обеспечивать закрытость служебных каналов, доводить правила сообщества и сведения об обработке данных до участников и использовать модерацию, жалобы и журналы по назначению.
+Администрация сервера обязуется предоставлять только необходимые разрешения, проверять права сотрудников, обеспечивать закрытость служебных каналов, доводить правила сообщества и сведения об обработке данных до участников и использовать инструменты модерации, систему тикетов и журналы по назначению.
 
-Акки исполняет предусмотренные функции и правила, но не заменяет администрацию сервера. Решения модераторов, включая ограничения и рассмотрение жалоб, относятся к ответственности уполномоченных лиц сервера. Жалобу на действия команды можно подать через доступную процедуру сервера; решения Акки, связанные с работой приложения, можно оспорить через поддержку разработчика.
+Акки исполняет предусмотренные функции и правила, но не заменяет администрацию сервера. Решения о мерах модерации и по обращениям в тикетах относятся к ответственности уполномоченных лиц сервера. Жалобу на действия команды можно подать через доступную процедуру сервера; решения Акки, связанные с работой приложения, можно оспорить через поддержку разработчика.
 
 ## 4. Допустимое поведение
 
@@ -38,7 +38,7 @@
 - спама, мошенничества, преследования, угроз, травли и незаконного распространения персональных данных;
 - обхода ограничений или прав доступа, эксплуатации ошибок, вмешательства в работу приложения или инфраструктуры;
 - злоупотребления виртуальной экономикой, создания искусственной активности или манипулирования рейтингами;
-- подачи заведомо ложных жалоб, подделки доказательств, публичного раскрытия закрытых журналов и использования инструментов модерации для дискриминации или личной мести.
+- подачи заведомо ложных сведений через систему тикетов, подделки доказательств, публичного раскрытия закрытых журналов и использования инструментов модерации для дискриминации или личной мести.
 
 О найденной уязвимости сообщайте приватно через поддержку. Не используйте её для получения доступа к чужим сведениям или нарушения работы сервиса.
 
@@ -52,7 +52,7 @@
 
 ## 6. Контент пользователей
 
-Пользователь сохраняет права на собственные материалы. Передавая Акки текст, изображения или иные материалы, он предоставляет разрешение обрабатывать и отображать их исключительно в объёме, необходимом для запрошенной функции, например профиля, жалобы или обращения.
+Пользователь сохраняет права на собственные материалы. Передавая Акки текст, изображения или иные материалы, он предоставляет разрешение обрабатывать и отображать их исключительно в объёме, необходимом для запрошенной функции, например профиля или тикета.
 
 Не передавайте чужие личные данные и закрытые материалы без законного основания. Предоставляйте доказательства только в объёме, необходимом для рассмотрения вопроса.
 
@@ -98,7 +98,7 @@ You must be eligible to use Discord under its age requirements and the laws of y
 
 ## 2. Features and access
 
-Akki provides community management, moderation, logs, statistics and levels, a virtual economy, profiles, achievements, a shop, private rooms, partnerships, clans and events.
+Akki provides community management, moderation, a ticket system, logs, statistics and levels, a virtual economy, profiles, achievements, a shop, private rooms, partnerships, clans and events.
 
 Availability depends on enabled modules, server settings, Discord permissions and assigned access rights. The server owner decides which modules to use.
 
@@ -108,9 +108,9 @@ Using the application does not grant access to its source code or administrative
 
 Only a person authorized to install Akki and manage its settings may do so.
 
-Server administrators must grant only necessary permissions, review staff access, restrict staff channels, inform members of community rules and data processing, and use moderation, reporting and logging features for their intended purposes.
+Server administrators must grant only necessary permissions, review staff access, restrict staff channels, inform members of community rules and data processing, and use moderation, ticketing and logging features for their intended purposes.
 
-Akki implements its supported features and rules but does not replace server administration. Moderation decisions, including restrictions and report review, are the responsibility of authorized server staff. Complaints about staff actions may be submitted through available server procedures; issues relating to the application's operation can be raised with the developer's support team.
+Akki implements its supported features and rules but does not replace server administration. Decisions about moderation measures and tickets are the responsibility of authorized server staff. Complaints about staff actions may be submitted through available server procedures; issues relating to the application's operation can be raised with the developer's support team.
 
 ## 4. Acceptable use
 
@@ -120,7 +120,7 @@ You must not use Akki to:
 - send spam, commit fraud, harass, threaten, bully or unlawfully disclose personal information;
 - bypass restrictions or access permissions, exploit bugs, or interfere with the application or its infrastructure;
 - abuse the virtual economy, generate artificial activity or manipulate rankings;
-- knowingly submit false reports, falsify evidence, publicly disclose restricted logs, or misuse moderation tools for discrimination or personal retaliation.
+- knowingly submit false information through the ticket system, falsify evidence, publicly disclose restricted logs, or misuse moderation tools for discrimination or personal retaliation.
 
 Report discovered vulnerabilities privately through support. Do not exploit them to obtain other people's data or disrupt the service.
 
@@ -134,7 +134,7 @@ Purchases made with virtual coins are not real-money purchases.
 
 ## 6. User content
 
-Users retain rights to their own materials. By submitting text, images or other materials to Akki, users authorize processing and display only to the extent necessary to provide the requested feature, such as a profile, report or support request.
+Users retain rights to their own materials. By submitting text, images or other materials to Akki, users authorize processing and display only to the extent necessary to provide the requested feature, such as a profile or ticket.
 
 Do not submit other people's personal information or private materials without a lawful basis, or evidence beyond what is necessary to review the issue.
 
