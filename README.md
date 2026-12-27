@@ -31,7 +31,7 @@
 
 ### Интерфейс Akki / Akki interface
 
-Примеры карточек с сервера ︿ ATRIUM. Нажми на изображение, чтобы открыть его в полном размере.
+Примеры карточек с сервера ︿ ATRIUM.
 
 Examples of cards from the ︿ ATRIUM server. Click an image to view it at full size.
 
