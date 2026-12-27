@@ -4,7 +4,7 @@
 
 # Условия использования Akki (RU)
 
-Редакция 1.0
+Редакция 1.1
 
 Настоящие условия регулируют использование независимого приложения Akki («Акки») для Discord. Разработчик приложения — cookiiekomori.
 
@@ -16,7 +16,7 @@
 
 ## 2. Функции и доступ
 
-Акки предоставляет инструменты управления сообществом: модерацию, систему тикетов, журналы, статистику и уровни, виртуальную экономику, профили, достижения, магазин, личные комнаты, пары, кланы и события.
+Акки предоставляет инструменты управления сообществом: модерацию, систему тикетов, журналы, статистику и уровни, виртуальную экономику, профили, достижения, магазин, личные комнаты, пары, кланы и события. Встроенная игра Rabbit Party предлагает одиночные игры и сетевые состязания. Сетевые результаты временные, могут сбрасываться при завершении комнаты или перезапуске сервиса и не влияют на баланс монет и уровни Акки.
 
 Доступность зависит от включённых модулей, настроек сервера, разрешений Discord и назначенных прав. Владелец сервера решает, какие модули использовать.
 
@@ -37,7 +37,7 @@
 - нарушения закона, правил Discord или прав других лиц;
 - спама, мошенничества, преследования, угроз, травли и незаконного распространения персональных данных;
 - обхода ограничений или прав доступа, эксплуатации ошибок, вмешательства в работу приложения или инфраструктуры;
-- злоупотребления виртуальной экономикой, создания искусственной активности или манипулирования рейтингами;
+- злоупотребления виртуальной экономикой, создания искусственной активности или манипулирования рейтингами и результатами Rabbit Party;
 - подачи заведомо ложных сведений через систему тикетов, подделки доказательств, публичного раскрытия закрытых журналов и использования инструментов модерации для дискриминации или личной мести.
 
 О найденной уязвимости сообщайте приватно через поддержку. Не используйте её для получения доступа к чужим сведениям или нарушения работы сервиса.
@@ -86,7 +86,7 @@
 
 # Akki Terms of Service (EN)
 
-Version 1.0
+Version 1.1
 
 These terms govern the use of Akki, an independent application for Discord. Akki is developed by cookiiekomori.
 
@@ -98,7 +98,7 @@ You must be eligible to use Discord under its age requirements and the laws of y
 
 ## 2. Features and access
 
-Akki provides community management, moderation, a ticket system, logs, statistics and levels, a virtual economy, profiles, achievements, a shop, private rooms, partnerships, clans and events.
+Akki provides community management, moderation, a ticket system, logs, statistics and levels, a virtual economy, profiles, achievements, a shop, private rooms, partnerships, clans and events. Its embedded Rabbit Party game offers solo games and multiplayer contests. Network game results are temporary, may be reset when a room ends or the game service restarts, and do not affect Akki coin balances or levels.
 
 Availability depends on enabled modules, server settings, Discord permissions and assigned access rights. The server owner decides which modules to use.
 
@@ -119,7 +119,7 @@ You must not use Akki to:
 - violate the law, Discord's rules or the rights of other people;
 - send spam, commit fraud, harass, threaten, bully or unlawfully disclose personal information;
 - bypass restrictions or access permissions, exploit bugs, or interfere with the application or its infrastructure;
-- abuse the virtual economy, generate artificial activity or manipulate rankings;
+- abuse the virtual economy, generate artificial activity or manipulate rankings and Rabbit Party results;
 - knowingly submit false information through the ticket system, falsify evidence, publicly disclose restricted logs, or misuse moderation tools for discrimination or personal retaliation.
 
 Report discovered vulnerabilities privately through support. Do not exploit them to obtain other people's data or disrupt the service.
