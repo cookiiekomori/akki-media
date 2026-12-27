@@ -1,0 +1,39 @@
+name: Update README badges
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,37 * * * *'
+  push:
+    branches: [main]
+    paths:
+      - servers.json
+      - scripts/update_badges.py
+      - .github/workflows/update-badges.yml
+permissions:
+  contents: write
+concurrency:
+  group: akki-media-badges
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Render badges from live counts
+        run: python3 scripts/update_badges.py
+      - name: Publish changed SVGs only
+        run: |
+          git add -- badges/akki-servers.svg badges/atrium-members.svg
+          if git diff --cached --quiet; then
+            echo "Counts unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Discord counters"
+          git pull --rebase origin main
+          git push origin HEAD:main
