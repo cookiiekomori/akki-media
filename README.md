@@ -4,7 +4,7 @@
 
 [![AKKI SERVERS](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fcookiiekomori%2Fakki-media%2Fmain%2Fservers.json&query=%24.servers&label=AKKI%20SERVERS&color=7C2437&labelColor=25232A&style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=1193474815655411782) [![ATRIUM MEMBERS](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FZSUpv25GRz%3Fwith_counts%3Dtrue&query=%24.approximate_member_count&label=ATRIUM%20MEMBERS&color=7C2437&labelColor=25232A&style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZSUpv25GRz)
 
-[Русский](#russian) · [English](#english)
+[Русский](#russian) · [English](#english) · [Интерфейс / Interface](#showcase)
 
 <a name="russian"></a>
 
@@ -26,6 +26,24 @@
 - **Система тикетов.** Участники могут создавать обращения и общаться с командой в закрытом чате, прикладывая необходимые материалы.
 - **Sentinel — журналы.** Удаление и изменение сообщений, вход и выход участников, изменения ролей, никнеймов и каналов, наказания, действия модераторов и служебные события.
 - **Управление и права доступа.** Владелец сервера настраивает модули, уведомления, команду и доступ к функциям по ролям или отдельным участникам.
+
+<a name="showcase"></a>
+
+### Интерфейс Akki / Akki interface
+
+Примеры карточек с сервера ︿ ATRIUM. Нажми на изображение, чтобы открыть его в полном размере.
+
+Examples of cards from the ︿ ATRIUM server. Click an image to view it at full size.
+
+| Профиль / Profile | Уровень / Rank |
+| :---: | :---: |
+| [![Карточка участника](profile.png)](profile.png) | [![Карточка уровня](rank.png)](rank.png) |
+| Персональная карточка с описанием, уровнем, кланом, парой и достижениями. <br> Personal card with a bio, level, clan, partner and achievements. | Текущий уровень, общий опыт, место в рейтинге и прогресс до следующего уровня. <br> Current level, total XP, ranking position and progress to the next level. |
+
+| Рейтинг по опыту / XP leaderboard | Рейтинг активности / Activity leaderboard |
+| :---: | :---: |
+| [![Рейтинг по опыту](top.png)](top.png) | [![Рейтинг активности](activity.png)](activity.png) |
+| Список участников по накопленному опыту с отображением уровня и XP за всё время. <br> All-time ranking of members by total XP, including their levels. | Сравнение активности участников по баллам за выбранный период. <br> Comparison of members by activity points over a selected period. |
 
 ### С чего начать
 
@@ -62,6 +80,8 @@
 - **Sentinel — logging.** Message deletions and edits, member joins and departures, role, nickname and channel changes, punishments, moderator actions and operational events.
 - **Administration and access control.** Server owners configure modules, notifications, staff and access to features for individual members or roles.
 
+[View interface examples](#showcase)
+
 ### Getting started
 
 Run `/help` on a server to see the commands available to you. Available features depend on server settings, enabled modules and your access permissions.
@@ -73,3 +93,4 @@ Run `/help` on a server to see the commands available to you. Available features
 - [Terms of Service](TERMS.md#english)
 
 [Русская версия](#russian)
+
