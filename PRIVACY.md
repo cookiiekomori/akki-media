@@ -4,7 +4,7 @@
 
 # Политика конфиденциальности Akki (RU)
 
-Редакция 1.1
+Редакция 1.2
 
 Akki («Акки») — независимое приложение для Discord, предназначенное для управления сообществами и взаимодействия их участников. Настоящая политика объясняет, какие данные обрабатываются при использовании Акки, зачем они нужны и как пользователь может распоряжаться своими данными.
 
@@ -22,7 +22,7 @@ Discord отдельно обрабатывает данные в соответ
 - Данные прогресса: опыт, уровни, награды, балансы виртуальных монет, история переводов и административных изменений, а при подключении соответствующих функций — профили, достижения, инвентари, личные комнаты, пары, кланы и участие в событиях.
 - Данные модерации: предупреждения, ограничения, изоляция (Jail), сроки, основания, история действий и апелляции.
 - Данные обращений (тикетов): сведения, указанные в форме, сообщения в закрытом чате и добровольно приложенные материалы, включая изображения, могут обрабатываться при рассмотрении обращения.
-- Данные Rabbit Party: при авторизации через Discord игра получает идентификатор пользователя и отображаемое имя (область доступа `identify`). Для сетевой игры обрабатываются временный идентификатор сеанса, идентификатор игровой комнаты, игровые действия, результаты, очки, отметки времени и технические данные соединения, необходимые для ограничения частоты запросов. Другие игроки видят отображаемые имена и результаты в общей игровой комнате.
+- Данные Rabbit Party: при авторизации через Discord игра получает идентификатор пользователя и отображаемое имя (область доступа `identify`). Для сетевой игры обрабатываются временный идентификатор сеанса, идентификатор игровой комнаты, игровые действия, результаты, очки, отметки времени и технические данные соединения, необходимые для ограничения частоты запросов. Другие игроки видят отображаемые имена и результаты в общей игровой комнате. С добровольного согласия Rabbit Party передаёт Discord режим игры, счёт, время игры и число участников для отображения активности. Эту функцию можно отключить в игре; отказ не ограничивает доступ к ней.
 - Служебные данные: вызовы команд, время событий, состояния модулей, ошибки и сведения, необходимые для диагностики и безопасности.
 
 Sentinel фиксирует события изменения и удаления сообщений в каналах, для которых включено журналирование. При удалении в журнале отображается исходный текст сообщения, при изменении — текст до и после правки. Запись также может содержать идентификатор сообщения, автора, канал, время события и ссылку на сообщение. Для восстановления исходного текста Акки временно сохраняет содержимое сообщений. Доступ к журналам предоставляется только уполномоченным лицам для целей модерации. Sentinel не предназначен для создания бессрочного архива переписки и не собирает личные сообщения между пользователями. Исходные данные хранятся не дольше, чем это необходимо для работы журналирования; записи о нарушениях хранятся в соответствии с их целями модерации и правилами удаления данных. Материалы, которые пользователь сам передал в тикете, обрабатываются отдельно.
@@ -90,7 +90,7 @@ Akki использует ограничение доступа и раздел�
 
 # Akki Privacy Policy (EN)
 
-Version 1.1
+Version 1.2
 
 Akki is an independent Discord application designed to help manage communities and support interaction among their members. This policy explains what data Akki processes, why it is needed, and how users can exercise their rights.
 
@@ -108,7 +108,7 @@ Discord processes data separately under its own [Privacy Policy](https://discord
 - Progress data: experience, levels, rewards, virtual coin balances, transfer history and administrative changes; where the respective features are enabled, profiles, achievements, inventories, private rooms, partnerships, clans and event participation.
 - Moderation data: warnings, restrictions, isolation (Jail), durations, reasons, action history and appeals.
 - Ticket data: information submitted through the form, messages in the private channel and voluntarily attached materials, including images, may be processed when handling a ticket.
-- Rabbit Party data: when a user authorizes via Discord, the game obtains the user ID and display name (`identify` scope). Network play processes a temporary session identifier, game room identifier, game actions, results, scores, timestamps and connection data needed for rate limiting. Other players see display names and results in the shared game room.
+- Rabbit Party data: when a user authorizes via Discord, the game obtains the user ID and display name (`identify` scope). Network play processes a temporary session identifier, game room identifier, game actions, results, scores, timestamps and connection data needed for rate limiting. Other players see display names and results in the shared game room. With your consent, Rabbit Party sends your game mode, score, play time and player count to Discord to display your activity. You can turn this feature off in the game; declining does not limit access to the game.
 - Operational data: command use, event times, module states, errors and information necessary for troubleshooting and security.
 
 Sentinel records message edits and deletions in channels configured for logging. A deletion log displays the original text, while an edit log displays the text before and after the edit. The record may also include the message identifier, author, channel, event time and message link. Akki temporarily retains message content to recover the original text. Logs are accessible only to authorized people for moderation purposes. Sentinel is not intended to create an indefinite conversation archive and does not collect private messages between users. Original data is retained no longer than necessary for logging; records relating to violations are retained according to their moderation purposes and data deletion rules. Materials a user voluntarily submits in a ticket are processed separately.
