@@ -31,7 +31,7 @@
 
 [![Rabbit Party](rabbit-party-cover.jpg)](https://discord.com/activities/1193474815655411782?link_id=0-1586928242907021594)
 
-Rabbit Party — игровой зал внутри Discord: короткие состязания, головоломки и турниры для одиночной игры и компании. Здесь можно сыграть в морковный переполох, реакцию, память, сапёр, крестики-нолики и слияние. В сетевом зале также доступны кроличья гонка, ледяной пол, лабиринт, морской бой, захват территории и четыре в ряд. Соревнуйтесь с друзьями в комнатах на 2–4 игроков или проходите одиночные игры в браузере.
+Rabbit Party — игровой зал внутри Discord: короткие состязания, головоломки и турниры для одиночной игры и компании. В зале доступны морковный переполох, реакция, память, сапёр, крестики-нолики, слияние, кроличья гонка, ледяной пол, лабиринт, морской бой, захват территории и четыре в ряд. Соревнуйтесь с друзьями в комнатах на 2–4 игроков, играйте против компьютера или проходите одиночные игры прямо в браузере.
 
 - [Играть в Discord](https://discord.com/activities/1193474815655411782?link_id=0-1586928242907021594) — совместная и одиночная игра.
 - [Играть в браузере](https://rabbit-party-atrium.twc1.net/) — локальные режимы без входа; онлайн доступен через Discord.
@@ -91,7 +91,7 @@ Examples of cards from the ︿ ATRIUM server. Click an image to view it at full 
 
 ### Rabbit Party · ATRIUM Arcade
 
-Rabbit Party is an arcade inside Discord with short challenges, puzzles and tournaments for solo play and groups of friends. Try Carrot Chaos, reaction challenges, memory, Minesweeper, Tic-Tac-Toe and tile merging. The online arcade also features Rabbit Race, Ice Floor, Maze, Battleship, Territory Capture and Four in a Row. Challenge friends in rooms for 2–4 players or play solo games in your browser.
+Rabbit Party is an arcade inside Discord with short challenges, puzzles and tournaments for solo play and groups of friends. Try Carrot Chaos, reaction challenges, memory, Minesweeper, Tic-Tac-Toe, tile merging, Rabbit Race, Ice Floor, Maze, Battleship, Territory Capture and Four in a Row. Challenge friends in rooms for 2–4 players, compete against the computer, or enjoy solo games in your browser.
 
 - [Play in Discord](https://discord.com/activities/1193474815655411782?link_id=0-1586928242907021594) — multiplayer and solo.
 - [Play in your browser](https://rabbit-party-atrium.twc1.net/) — local modes without signing in; online play is available through Discord.
