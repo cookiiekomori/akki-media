@@ -27,6 +27,15 @@
 - **Sentinel — журналы.** Удаление и изменение сообщений, вход и выход участников, изменения ролей, никнеймов и каналов, наказания, действия модераторов и служебные события.
 - **Управление и права доступа.** Владелец сервера настраивает модули, уведомления, команду и доступ к функциям по ролям или отдельным участникам.
 
+### Rabbit Party · ATRIUM Arcade
+
+[![Rabbit Party](rabbit-party-cover.jpg)](https://discord.com/activities/1193474815655411782?link_id=0-1586928242907021594)
+
+Rabbit Party — игровой зал внутри Discord: короткие состязания, головоломки и турниры для одиночной игры и компании. Морковный переполох, реакция, память, сапёр, крестики-нолики, слияние и общий турнир. Сетевые режимы рассчитаны на 2–4 игроков в зависимости от игры; доступно и одиночное прохождение. Поддержка смартфонов включена. При запуске через Discord игровой статус обновляется автоматически, если разрешение предоставлено; его можно отключить в игре.
+
+- [Играть в Discord](https://discord.com/activities/1193474815655411782?link_id=0-1586928242907021594) — совместная и одиночная игра.
+- [Играть в браузере](https://rabbit-party-atrium.twc1.net/) — локальные режимы без входа; онлайн доступен через Discord.
+
 <a name="showcase"></a>
 
 ### Интерфейс Akki / Akki interface
@@ -79,6 +88,14 @@ Examples of cards from the ︿ ATRIUM server. Click an image to view it at full 
 - **Ticket system.** Members can submit requests, communicate with staff in a private channel and attach relevant materials.
 - **Sentinel — logging.** Message deletions and edits, member joins and departures, role, nickname and channel changes, punishments, moderator actions and operational events.
 - **Administration and access control.** Server owners configure modules, notifications, staff and access to features for individual members or roles.
+
+### Rabbit Party · ATRIUM Arcade
+
+Rabbit Party is an arcade inside Discord with short challenges, puzzles and tournaments for solo play and groups of friends. Try Carrot Chaos, reaction challenges, memory, Minesweeper, Tic-Tac-Toe, tile merging and a shared tournament. Online modes support 2–4 players depending on the game, and solo modes are also available. Mobile support is enabled. When launched through Discord, game status updates automatically if permission is granted; it can be disabled in the game.
+
+- [Play in Discord](https://discord.com/activities/1193474815655411782?link_id=0-1586928242907021594) — multiplayer and solo.
+- [Play in your browser](https://rabbit-party-atrium.twc1.net/) — local modes without signing in; online play is available through Discord.
+- [View the cover](rabbit-party-cover.jpg)
 
 [View interface examples](#showcase)
 
