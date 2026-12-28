@@ -2,6 +2,8 @@
 
 ![Akki](https://raw.githubusercontent.com/cookiiekomori/akki-media/7d0dc6c13ab4dbec34f9fd6fc194c10f67de682b/Akki-Discovery-Cover.png)
 
+**Проект [ATRIUM Studio](https://cookiiekomori.github.io/atrium-studio/) / A project by ATRIUM Studio.**
+
 [![AKKI SERVERS](badges/akki-servers.svg)](https://discord.com/oauth2/authorize?client_id=1193474815655411782) [![ATRIUM MEMBERS](badges/atrium-members.svg)](https://discord.gg/ZSUpv25GRz)
 
 [Русский](#russian) · [English](#english) · [Интерфейс / Interface](#showcase)
